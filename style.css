@@ -93,10 +93,7 @@ html {
 }
 
 .logo-img {
-    height: 70px;
-    width: auto;
-    transition: var(--transition);
-    filter: drop-shadow(0 2px 8px rgba(37, 99, 235, 0.3));
+    display: none;
 }
 
 .logo-img:hover {
