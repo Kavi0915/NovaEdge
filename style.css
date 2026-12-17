@@ -28,6 +28,7 @@ body {
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 .container {
@@ -718,41 +719,96 @@ section {
 
 /* Responsive Design */
 @media (max-width: 768px) {
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    section {
+        padding: 56px 0;
+    }
+
+    .navbar {
+        padding: 0.75rem 0;
+    }
+
     .hamburger {
         display: flex;
+        flex-shrink: 0;
+    }
+
+    .logo-link {
+        gap: 8px;
+    }
+
+    .logo-link > div:first-child {
+        font-size: 22px !important;
+        margin-right: 0 !important;
     }
 
     .logo-name {
-        font-size: 1.6rem;
+        font-size: 1.35rem;
     }
 
     .logo-sub {
-        font-size: 1rem;
+        font-size: 0.78rem;
+        letter-spacing: 0.12rem;
     }
 
     .nav-menu {
         position: fixed;
-        left: -100%;
-        top: 70px;
+        left: 0;
+        top: 68px;
+        transform: translateX(-100%);
         flex-direction: column;
+        gap: 0;
         background: white;
-        width: 100%;
+        width: 100vw;
         text-align: center;
         transition: var(--transition);
         box-shadow: var(--shadow);
-        padding: 2rem 0;
+        padding: 0.5rem 0 1rem;
     }
 
     .nav-menu.active {
-        left: 0;
+        transform: translateX(0);
+    }
+
+    .nav-menu li {
+        width: 100%;
+    }
+
+    .nav-menu a {
+        display: block;
+        padding: 0.85rem 1rem;
+    }
+
+    .nav-menu a::after {
+        display: none;
+    }
+
+    .hero {
+        min-height: 100svh;
+        padding: 110px 16px 40px;
     }
 
     .hero-title {
-        font-size: 2rem;
+        font-size: clamp(2rem, 9vw, 2.6rem);
+        line-height: 1.12;
     }
 
     .hero-subtitle {
         font-size: 1.1rem;
+        line-height: 1.5;
+        margin-bottom: 1.25rem;
+    }
+
+    .hero-contact {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        font-size: 1rem !important;
+        margin-bottom: 1.25rem !important;
     }
 
     .hero-buttons {
@@ -760,17 +816,39 @@ section {
         align-items: center;
     }
 
+    .hero-buttons .btn {
+        width: min(280px, 100%);
+    }
+
     .about-content,
     .contact-content {
         grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .about-text h3 {
+        font-size: 1.5rem;
+    }
+
+    .about-text > div[style] {
+        padding: 16px !important;
     }
 
     .stats {
         grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .stat-item h4 {
+        font-size: 1.3rem;
     }
 
     .services-grid {
         grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 1.25rem;
     }
 
     .service-category {
@@ -781,6 +859,11 @@ section {
         font-size: 1.6rem;
     }
 
+    .category-desc,
+    .category-support {
+        text-align: left;
+    }
+
     .image-placeholder {
         width: 100%;
         height: 300px;
@@ -788,12 +871,65 @@ section {
 
     .section-title {
         font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .section-subtitle {
+        margin-bottom: 2rem;
+    }
+
+    .contact-form {
+        padding: 1.25rem;
+    }
+
+    .info-item {
+        gap: 1rem;
+    }
+
+    .whatsapp-cta {
+        margin: 1rem 0;
+    }
+
+    .btn-whatsapp {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+        padding: 14px 18px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .footer-brand {
+        justify-content: flex-start;
     }
 }
 
 @media (max-width: 480px) {
+    .navbar {
+        padding: 0.55rem 0;
+    }
+
+    .logo-name {
+        font-size: 1.15rem;
+    }
+
+    .logo-sub {
+        font-size: 0.68rem;
+    }
+
+    .nav-menu {
+        top: 58px;
+    }
+
     .hero-title {
         font-size: 1.8rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
     }
 
     .btn {
@@ -803,5 +939,36 @@ section {
 
     .floating-box {
         display: none;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+
+    .category-title {
+        font-size: 1.35rem;
+    }
+
+    .service-icon {
+        width: 62px;
+        height: 62px;
+    }
+
+    .image-placeholder {
+        height: 220px;
+    }
+
+    .image-placeholder i {
+        font-size: 7rem;
+    }
+
+    .social-links,
+    .footer-social {
+        flex-wrap: wrap;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 16px;
     }
 }

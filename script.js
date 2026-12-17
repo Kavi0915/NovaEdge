@@ -17,6 +17,14 @@ document.querySelectorAll('.nav-menu a').forEach(link => {
     });
 });
 
+// Keep the mobile menu closed and reset the icon after resizing to desktop
+window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) {
+        navMenu.classList.remove('active');
+        hamburger.classList.remove('active');
+    }
+});
+
 // Smooth scroll for all anchor links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
