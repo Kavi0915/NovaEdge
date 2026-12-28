@@ -668,6 +668,39 @@ section {
     color: var(--text-light);
 }
 
+.faq {
+    background: white;
+}
+
+.faq-list {
+    display: grid;
+    gap: 1rem;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    background: var(--light-color);
+}
+
+.faq-item summary {
+    color: var(--dark-color);
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.faq-item summary:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+.faq-item p {
+    margin-top: 0.75rem;
+    color: var(--text-light);
+}
+
 /* Contact Section */
 .contact {
     background: var(--light-color);
