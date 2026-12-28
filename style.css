@@ -601,6 +601,9 @@ section {
 }
 
 .demo-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     padding-top: 2.5rem;
 }
@@ -632,6 +635,27 @@ section {
 .coming-soon {
     margin-top: 0.75rem;
     color: var(--text-light);
+}
+
+.demo-description {
+    min-height: 3.2em;
+    margin: 0.75rem 0 1rem;
+    color: var(--text-light);
+}
+
+.demo-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    margin-top: auto;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.demo-link:hover {
+    text-decoration: underline;
 }
 
 .process-grid {
