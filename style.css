@@ -29,6 +29,7 @@ body {
 html {
     scroll-behavior: smooth;
     overflow-x: hidden;
+    scroll-padding-top: 5rem;
 }
 
 .container {
@@ -109,7 +110,11 @@ html {
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: 2rem;
+    gap: 0.5rem;
+}
+
+.nav-menu a {
+    font-size: 0.95rem;
 }
 
 .nav-menu a {
@@ -461,6 +466,208 @@ section {
     line-height: 1.8;
 }
 
+.featured-service .category-title {
+    font-size: 2.5rem;
+}
+
+.featured-service-card {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 3rem;
+    border-color: rgba(37, 99, 235, 0.15);
+}
+
+.featured-service-card h4 {
+    font-size: 1.6rem;
+    margin-bottom: 0.75rem;
+}
+
+.featured-service-card p {
+    max-width: 600px;
+    margin: 0 auto 1.25rem;
+}
+
+.text-link {
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+.other-services .category-title {
+    font-size: 1.6rem;
+}
+
+.other-services .service-card {
+    padding: 1.4rem;
+}
+
+.other-services .service-icon {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 0.8rem;
+}
+
+.other-services .service-icon i {
+    font-size: 1.4rem;
+}
+
+.other-services .service-card h4 {
+    font-size: 1rem;
+}
+
+.other-services .service-card p {
+    font-size: 0.92rem;
+    margin-top: 0.5rem;
+}
+
+/* Packages, demos, and process */
+.packages,
+.how-we-work {
+    background: var(--light-color);
+}
+
+.packages-grid,
+.demos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.package-card,
+.demo-card {
+    position: relative;
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.package-card {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid transparent;
+}
+
+.package-featured {
+    border-color: var(--primary-color);
+}
+
+.package-card h3,
+.demo-card h3 {
+    color: var(--dark-color);
+    font-size: 1.4rem;
+}
+
+.package-price {
+    color: var(--primary-color);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0.75rem 0 1rem;
+}
+
+.package-card ul {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+
+.package-card li {
+    color: var(--text-light);
+    padding: 0.4rem 0;
+}
+
+.package-card li::before {
+    content: "\2713";
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-right: 0.6rem;
+}
+
+.package-card .btn {
+    margin-top: auto;
+    text-align: center;
+    background: var(--gradient);
+    color: white;
+}
+
+.package-note,
+.payment-note {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-light);
+}
+
+.demo-card {
+    text-align: center;
+    padding-top: 2.5rem;
+}
+
+.demo-label {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.3rem 0.75rem;
+    border-radius: 50px;
+    background: #dbeafe;
+    color: var(--primary-color);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.demo-icon {
+    display: grid;
+    place-items: center;
+    width: 74px;
+    height: 74px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background: var(--gradient);
+    color: white;
+    font-size: 1.8rem;
+}
+
+.coming-soon {
+    margin-top: 0.75rem;
+    color: var(--text-light);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.process-step {
+    padding: 1.5rem;
+    border-radius: 15px;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.process-step > span {
+    display: inline-grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+    background: var(--gradient);
+    color: white;
+    font-weight: 700;
+}
+
+.process-step h3 {
+    margin-bottom: 0.5rem;
+    color: var(--dark-color);
+}
+
+.process-step p {
+    color: var(--text-light);
+}
+
 /* Contact Section */
 .contact {
     background: var(--light-color);
@@ -498,6 +705,10 @@ section {
 
 .info-item p {
     color: var(--text-light);
+}
+
+.info-item p a {
+    color: inherit;
 }
 
 .social-links {
@@ -581,6 +792,13 @@ section {
     margin-bottom: 1.5rem;
 }
 
+.form-group label {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: var(--dark-color);
+    font-weight: 600;
+}
+
 .form-group input,
 .form-group textarea {
     width: 100%;
@@ -602,11 +820,17 @@ section {
     resize: vertical;
 }
 
+.form-notice {
+    margin-bottom: 1.5rem;
+    color: var(--text-light);
+}
+
 .contact-form .btn-primary {
     width: 100%;
     border: none;
     cursor: pointer;
     background: var(--gradient);
+    color: white;
     padding: 15px;
 }
 
@@ -768,6 +992,8 @@ section {
         transition: var(--transition);
         box-shadow: var(--shadow);
         padding: 0.5rem 0 1rem;
+        max-height: calc(100dvh - 68px);
+        overflow-y: auto;
     }
 
     .nav-menu.active {
@@ -803,14 +1029,6 @@ section {
         margin-bottom: 1.25rem;
     }
 
-    .hero-contact {
-        display: flex;
-        flex-direction: column;
-        gap: 0.4rem;
-        font-size: 1rem !important;
-        margin-bottom: 1.25rem !important;
-    }
-
     .hero-buttons {
         flex-direction: column;
         align-items: center;
@@ -830,21 +1048,29 @@ section {
         font-size: 1.5rem;
     }
 
-    .about-text > div[style] {
-        padding: 16px !important;
+    .services-grid {
+        grid-template-columns: 1fr;
     }
 
-    .stats {
+    .packages-grid,
+    .demos-grid,
+    .process-grid {
         grid-template-columns: 1fr;
         gap: 1rem;
     }
 
-    .stat-item h4 {
-        font-size: 1.3rem;
+    .featured-service .category-title {
+        font-size: 1.8rem;
     }
 
-    .services-grid {
-        grid-template-columns: 1fr;
+    .featured-service-card {
+        padding: 1.5rem;
+    }
+
+    .package-card,
+    .demo-card,
+    .process-step {
+        padding: 1.4rem;
     }
 
     .service-card {
@@ -922,6 +1148,7 @@ section {
 
     .nav-menu {
         top: 58px;
+        max-height: calc(100dvh - 58px);
     }
 
     .hero-title {
