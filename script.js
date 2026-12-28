@@ -87,7 +87,7 @@ contactForm.addEventListener('submit', (e) => {
         `Message: ${formData.get('message')}`
     ].join('\n');
 
-    window.open(`https://wa.me/94705903132?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    window.open(`https://wa.me/94786824753?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
 });
 
 // Add CSS animations
